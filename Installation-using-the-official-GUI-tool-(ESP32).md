@@ -20,7 +20,7 @@ Now a new window opens.
 - Than make sure that the file is **checked** (click on the checkbox)
 - **Click on the `Default` button**
 - Set SPI Speed to `80Mhz`
-- Set Flash Size to `32Mbit`
+- Set SPI Mode to `QIO`
 - Select the COM Port of your ESP (usually it's **not** `COM1`)
 - BAUD can be set to `921600`
 - Verify that everything looks like the two picture below
