@@ -15,7 +15,7 @@ After downloading the file, unzip it and start `flash_download_tools_v3.6.8.exe`
 ## 3. Flashing the firmware bin files
 <img src="https://i.ibb.co/ZX9g5FS/Unbenannt.png" height="400px" align="right"><img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/images/ESP-RGB-DownloadTool_Dev.png" height="150px" align="right">After starting `flash_download_tools_v[...].exe` there should pop up two small windows. Now just click on the `Developer Mode` and`ESP8266 DownloadTool` button.
 Now a new window opens. 
-- Under the SPIDownload section select the `ESP-Relay_x.x.x_ESP8266.bin` file by clicking on the first `...` button
+- Under the SPIDownload section select the `ESP-Relay_x.x.x_ESP32.bin` file by clicking on the first `...` button
 - In the Textfield next to the "@" char put in this adress: `0x0`
 - Than make sure that the file is **checked** (click on the checkbox)
 - **Click on the `Default` button**
