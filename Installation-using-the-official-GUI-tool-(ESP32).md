@@ -28,5 +28,6 @@ Now a new window opens.
 
 - _(optionally)_ click on **ERASE** to erase the entire flash chip
 - click on `START`
+- on some boards you have to press the boot button to flash something
 
 Now the firmware will be flashed to the ESP. When the firmware flashing was successful you see this: <img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/images/ESP8266%20DownloadTool_finish.png" width="50px">. Finally restart your board.
