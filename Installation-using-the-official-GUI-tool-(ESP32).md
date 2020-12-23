@@ -24,7 +24,7 @@ Now a new window opens.
 - Select the COM Port of your ESP (usually it's **not** `COM1`)
 - BAUD can be set to `921600`
 - Verify that everything looks like the two picture below
-<br><img src="https://i.ibb.co/1qk16XL/esptool.png" width="33%">
+<br><img src="https://i.ibb.co/GQkHbbq/Unbenannt.png" width="33%">
 
 - _(optionally)_ click on **ERASE** to erase the entire flash chip
 - click on `START`
