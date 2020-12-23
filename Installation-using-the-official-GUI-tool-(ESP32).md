@@ -13,7 +13,7 @@ You can find it on Espressif's download page here: https://www.espressif.com/en/
 After downloading the file, unzip it and start `flash_download_tools_v3.6.8.exe`.
 
 ## 3. Flashing the firmware bin files
-<img src="https://i.ibb.co/ZX9g5FS/Unbenannt.png" height="400px" align="right"><img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/images/ESP-RGB-DownloadTool_Dev.png" height="150px" align="right">After starting `flash_download_tools_v[...].exe` there should pop up two small windows. Now just click on the `Developer Mode` and`ESP8266 DownloadTool` button.
+<img src="https://i.ibb.co/ZX9g5FS/Unbenannt.png" height="400px" align="right"><img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/images/ESP-RGB-DownloadTool_Dev.png" height="150px" align="right">After starting `flash_download_tools_v[...].exe` there should pop up two small windows. Now just click on the `Developer Mode` and`ESP32 DownloadTool` button.
 Now a new window opens. 
 - Under the SPIDownload section select the `ESP-Relay_x.x.x_ESP32.bin` file by clicking on the first `...` button
 - In the Textfield next to the "@" char put in this adress: `0x0`
